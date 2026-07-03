@@ -18,10 +18,11 @@
   특정 요일 외근, N시 이전/이후. 매칭 실패 시 "직접 칠해주세요" 안내)
 
 ## 기술 스택
-- React 18 + Vite, TypeScript
-- 스타일: Tailwind CSS (UI 라이브러리 금지 — 직접 구현)
+- React 19 + Vite, TypeScript
+- 스타일: Tailwind CSS v4 (CSS 기반 설정, @tailwindcss/vite 플러그인 — tailwind.config.js 없음. UI 라이브러리 금지, 직접 구현)
 - 상태: zustand (백엔드 없음, 전부 클라이언트)
 - 배포: Vercel
+- dev 서버 포트: 5199 고정 (vite.config.ts server.port + strictPort: true)
 
 ## 데이터
 - 6명 페르소나: /src/data/personas.ts

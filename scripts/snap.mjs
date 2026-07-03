@@ -7,7 +7,7 @@ const stamp = now.toISOString().slice(0, 16).replace('T', '_').replace(':', '');
 const dir = `docs/screenshots/${stamp}_${label}`;
 mkdirSync(dir, { recursive: true });
 
-const BASE = process.env.SNAP_BASE || 'http://localhost:5173';
+const BASE = process.env.SNAP_BASE || 'http://localhost:5199';
 const routes = [
   ['cover', '/'],
   ['create', '/create?demo=1'],
